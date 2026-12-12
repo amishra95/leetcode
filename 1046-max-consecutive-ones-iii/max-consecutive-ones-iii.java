@@ -12,6 +12,7 @@ class Solution {
             
             if(nums[right] != 1){
                 zeroCount++;
+                
             }
             if(zeroCount > k){
                 if(nums[left] == 0){
